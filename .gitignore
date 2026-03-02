@@ -1,0 +1,45 @@
+# dependencies
+node_modules/
+
+# next.js build output
+.next/
+out/
+
+# coverage and test artifacts
+coverage/
+.nyc_output/
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# TypeScript
+*.tsbuildinfo
+
+# docker/temp
+tmp/
+temp/
+*.pid
+
+TASKS.md
+AGENT_COMPLETED_TASKS.md
+ACCEPTED_TASKS.md
+TASK-*_EXECUTION_CHECKLIST.md
+DECISIONS/

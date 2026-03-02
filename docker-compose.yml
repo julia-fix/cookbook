@@ -1,0 +1,54 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      NODE_ENV: development
+      DATABASE_URL: postgresql://cookbook:cookbook@db:5432/cookbook
+      MEDIA_UPLOAD_ROOT: /data/uploads
+      WATCHPACK_POLLING: "true"
+      CHOKIDAR_USEPOLLING: "true"
+      CHOKIDAR_INTERVAL: "300"
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/app
+      - app_node_modules:/app/node_modules
+      - media_uploads:/data/uploads
+    command: sh -lc "sh ./scripts/ensure-node-modules.sh && npm run db:migrate && npm run dev:docker"
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "node -e \"fetch('http://127.0.0.1:3000').then((res)=>process.exit(res.ok ? 0 : 1)).catch(()=>process.exit(1))\"",
+        ]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 45s
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: cookbook
+      POSTGRES_USER: cookbook
+      POSTGRES_PASSWORD: cookbook
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+volumes:
+  app_node_modules:
+  postgres_data:
+  media_uploads:

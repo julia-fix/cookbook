@@ -1,0 +1,101 @@
+{
+  "Metadata": {
+    "title": "Cookbook App",
+    "description": "Social network for cooking lovers"
+  },
+  "Header": {
+    "brand": "Cookbook",
+    "home": "Home",
+    "recipes": "Recipes",
+    "mobileMenuTitle": "Menu",
+    "toggleMainMenu": "Toggle main menu",
+    "languageLabel": "Language",
+    "toggleTheme": "Toggle theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "languageEn": "English",
+    "languageRu": "Russian"
+  },
+  "AuthHeader": {
+    "login": "Login",
+    "openUserMenu": "Open user menu",
+    "viewProfile": "View profile",
+    "editProfile": "Edit profile",
+    "logout": "Logout"
+  },
+  "AuthForm": {
+    "tabLogin": "Login",
+    "tabSignup": "Sign up",
+    "email": "Email",
+    "password": "Password",
+    "username": "Username",
+    "displayName": "Display name",
+    "submitLogin": "Login",
+    "submitSignup": "Create account",
+    "fallbackLoginError": "Login failed.",
+    "fallbackSignupError": "Signup failed."
+  },
+  "HomePage": {
+    "title": "Welcome to CookBook",
+    "description": "Bootstrap is complete. This shell is ready for feature modules.",
+    "browseAllRecipes": "Browse All Recipes"
+  },
+  "RecipesPage": {
+    "title": "Recipes",
+    "description": "Base route scaffold for upcoming recipe features.",
+    "routeWired": "Route is wired",
+    "mantineActive": "Mantine UI is active"
+  },
+  "ProfilePage": {
+    "title": "Profile",
+    "editTitle": "Edit Profile",
+    "editProfile": "Edit profile",
+    "viewSubtitle": "Your public card and visibility setup.",
+    "editSubtitle": "Tune your profile details and manage profile images.",
+    "loginRequired": "Please log in first.",
+    "invalidValues": "Please provide valid profile values.",
+    "profileUpdated": "Profile updated.",
+    "updateFailed": "Update failed.",
+    "displayName": "Display name",
+    "profileVisibility": "Profile visibility",
+    "saveProfile": "Save profile",
+    "visibilityPrivate": "Private",
+    "visibilityFriends": "Friends only",
+    "visibilityPublic": "Public",
+    "backToHome": "Back to home",
+    "viewProfileAction": "Open profile",
+    "mediaTitle": "Profile images",
+    "mediaEmpty": "No profile images yet.",
+    "mediaLoading": "Loading images...",
+    "mediaLoadFailed": "Failed to load profile media.",
+    "uploadImage": "Upload image",
+    "deleteImage": "Delete image",
+    "setAsMain": "Set as main image",
+    "mainImage": "Main image",
+    "mediaUploadSuccess": "Image uploaded.",
+    "mediaUploadFailed": "Image upload failed.",
+    "mediaDeleteSuccess": "Image deleted.",
+    "mediaDeleteFailed": "Image delete failed.",
+    "mediaSetMainSuccess": "Main image updated.",
+    "mediaSetMainFailed": "Failed to set main image.",
+    "statsImages": "Images",
+    "statsMainImage": "Main image",
+    "statsUsername": "Username",
+    "statsSet": "Set",
+    "statsNotSet": "Not set"
+  },
+  "MediaApi": {
+    "unsupportedType": "Unsupported media type.",
+    "invalidPayload": "Invalid image payload.",
+    "processingFailed": "Failed to process image.",
+    "storageFailed": "Failed to store media.",
+    "recipeNotFound": "Recipe not found.",
+    "forbidden": "Forbidden.",
+    "mediaNotFound": "Media not found.",
+    "readFailed": "Failed to read media.",
+    "invalidVariant": "Invalid media variant."
+  },
+  "Redirects": {
+    "authLoginPath": "/auth/login"
+  }
+}

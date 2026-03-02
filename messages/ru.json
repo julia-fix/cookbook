@@ -1,0 +1,101 @@
+{
+  "Metadata": {
+    "title": "Cookbook App",
+    "description": "Социальная сеть для любителей готовить"
+  },
+  "Header": {
+    "brand": "Cookbook",
+    "home": "Главная",
+    "recipes": "Рецепты",
+    "mobileMenuTitle": "Меню",
+    "toggleMainMenu": "Открыть меню",
+    "languageLabel": "Язык",
+    "toggleTheme": "Переключить тему",
+    "themeLight": "Светлая",
+    "themeDark": "Темная",
+    "languageEn": "Английский",
+    "languageRu": "Русский"
+  },
+  "AuthHeader": {
+    "login": "Войти",
+    "openUserMenu": "Открыть меню пользователя",
+    "viewProfile": "Профиль",
+    "editProfile": "Редактировать профиль",
+    "logout": "Выйти"
+  },
+  "AuthForm": {
+    "tabLogin": "Вход",
+    "tabSignup": "Регистрация",
+    "email": "Email",
+    "password": "Пароль",
+    "username": "Имя пользователя",
+    "displayName": "Отображаемое имя",
+    "submitLogin": "Войти",
+    "submitSignup": "Создать аккаунт",
+    "fallbackLoginError": "Не удалось войти.",
+    "fallbackSignupError": "Не удалось зарегистрироваться."
+  },
+  "HomePage": {
+    "title": "Добро пожаловать в CookBook",
+    "description": "Базовая настройка завершена. Оболочка готова для модулей функций.",
+    "browseAllRecipes": "Смотреть все рецепты"
+  },
+  "RecipesPage": {
+    "title": "Рецепты",
+    "description": "Базовый каркас маршрута для будущих функций рецептов.",
+    "routeWired": "Маршрут подключен",
+    "mantineActive": "Mantine UI подключен"
+  },
+  "ProfilePage": {
+    "title": "Профиль",
+    "editTitle": "Редактирование профиля",
+    "editProfile": "Редактировать профиль",
+    "viewSubtitle": "Ваша публичная карточка и настройки видимости.",
+    "editSubtitle": "Настройте профиль и управляйте изображениями профиля.",
+    "loginRequired": "Сначала войдите в систему.",
+    "invalidValues": "Укажите корректные значения профиля.",
+    "profileUpdated": "Профиль обновлен.",
+    "updateFailed": "Не удалось обновить профиль.",
+    "displayName": "Отображаемое имя",
+    "profileVisibility": "Видимость профиля",
+    "saveProfile": "Сохранить профиль",
+    "visibilityPrivate": "Приватный",
+    "visibilityFriends": "Только друзья",
+    "visibilityPublic": "Публичный",
+    "backToHome": "На главную",
+    "viewProfileAction": "Открыть профиль",
+    "mediaTitle": "Изображения профиля",
+    "mediaEmpty": "У профиля пока нет изображений.",
+    "mediaLoading": "Загрузка изображений...",
+    "mediaLoadFailed": "Не удалось загрузить медиа профиля.",
+    "uploadImage": "Загрузить изображение",
+    "deleteImage": "Удалить изображение",
+    "setAsMain": "Сделать основным",
+    "mainImage": "Основное изображение",
+    "mediaUploadSuccess": "Изображение загружено.",
+    "mediaUploadFailed": "Не удалось загрузить изображение.",
+    "mediaDeleteSuccess": "Изображение удалено.",
+    "mediaDeleteFailed": "Не удалось удалить изображение.",
+    "mediaSetMainSuccess": "Основное изображение обновлено.",
+    "mediaSetMainFailed": "Не удалось выбрать основное изображение.",
+    "statsImages": "Изображений",
+    "statsMainImage": "Основное изображение",
+    "statsUsername": "Имя пользователя",
+    "statsSet": "Есть",
+    "statsNotSet": "Не задано"
+  },
+  "MediaApi": {
+    "unsupportedType": "Неподдерживаемый тип медиа.",
+    "invalidPayload": "Некорректные данные изображения.",
+    "processingFailed": "Не удалось обработать изображение.",
+    "storageFailed": "Не удалось сохранить медиа.",
+    "recipeNotFound": "Рецепт не найден.",
+    "forbidden": "Доступ запрещен.",
+    "mediaNotFound": "Медиа не найдено.",
+    "readFailed": "Не удалось прочитать медиа.",
+    "invalidVariant": "Некорректный вариант медиа."
+  },
+  "Redirects": {
+    "authLoginPath": "/auth/login"
+  }
+}
